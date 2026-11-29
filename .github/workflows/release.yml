@@ -39,7 +39,7 @@ jobs:
       # Image labels (including org.opencontainers.image.source) link the package to this repo,
       # so it shows under "Packages" on the repo page.
       - id: meta
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@v6
         with:
           images: ghcr.io/hemashreevi/${{ matrix.image.name }}
           tags: |
