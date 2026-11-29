@@ -1,0 +1,39 @@
+# Dependabot checks these dependencies every week and opens a pull request
+# when a newer (often security) version is out. Small updates come grouped in one PR.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directories:
+      - "/controller"
+      - "/detector"
+      - "/order-service"
+      - "/payment-service"
+      - "/user-service"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      pip-minor-and-patch:
+        update-types: [minor, patch]
+  - package-ecosystem: docker
+    directories:
+      - "/controller"
+      - "/demo"
+      - "/detector"
+      - "/order-service"
+      - "/payment-service"
+      - "/user-service"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      docker-minor-and-patch:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      github-actions-minor-and-patch:
+        update-types: [minor, patch]
