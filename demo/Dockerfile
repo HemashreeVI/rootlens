@@ -1,6 +1,6 @@
 # RootLens hosted demo: the whole lab in one container (see demo/run.py).
 # The normal setup is still `docker compose up`; this image is only for a free web host.
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 ARG PROMETHEUS_VERSION=3.5.0
 ADD https://github.com/prometheus/prometheus/releases/download/v${PROMETHEUS_VERSION}/prometheus-${PROMETHEUS_VERSION}.linux-amd64.tar.gz /tmp/prometheus.tar.gz
