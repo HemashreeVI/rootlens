@@ -2,7 +2,7 @@
 # official image. They are single static files, so they run fine here.
 FROM docker:29-cli AS dockercli
 
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 COPY --from=dockercli /usr/local/bin/docker /usr/local/bin/docker
 COPY --from=dockercli /usr/local/libexec/docker/cli-plugins/docker-compose /usr/local/libexec/docker/cli-plugins/docker-compose
